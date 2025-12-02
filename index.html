@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monkey King Barber Shop | Estilo a Domicilio en Callao</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Inter', sans-serif; }
+        /* Colores inspirados en el vintage premium */
+        .text-mk-gold { color: #D4AF37; /* Dorado Clásico */ }
+        .bg-mk-gold { background-color: #D4AF37; }
+        .border-mk-gold { border-color: #D4AF37; }
+        .bg-pattern {
+            /* Simula un patrón de barbería sutil para el fondo, usa un gris oscuro */
+            background-color: #0d0d0d; 
+            background-image: radial-gradient(#222 1px, transparent 1px),
+                                    radial-gradient(#222 1px, transparent 1px);
+            background-size: 40px 40px;
+            background-position: 0 0, 20px 20px;
+        }
+        .hero-bg {
+            /* Fondo con tu logo para un efecto dramático */
+            background-image: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.95)), url('logo.png');
+            background-size: cover;
+            background-position: center;
+        }
+        .btn-gold:hover {
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.6);
+            transform: translateY(-1px);
+        }
+    </style>
+</head>
+<body class="bg-gray-950 text-gray-100 antialiased">
+
+    <header class="sticky top-0 z-50 bg-gray-950/90 backdrop-blur-sm shadow-2xl shadow-black/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center h-20">
+            <a href="#" class="flex items-center space-x-2">
+                <i data-lucide="crown" class="w-7 h-7 text-mk-gold"></i>
+                <span class="text-2xl font-black tracking-widest text-white">MONKEY KING</span>
+                <span class="text-xs font-light tracking-wider text-mk-gold hidden sm:inline">BARBER SHOP</span>
+            </a>
+            
+            <nav class="hidden md:flex space-x-8">
+                <a href="#domicilio" class="text-sm font-medium hover:text-mk-gold transition duration-200">Servicio a Domicilio</a>
+                <a href="#catalogo" class="text-sm font-medium hover:text-mk-gold transition duration-200">Catálogo</a> <a href="#resenas" class="text-sm font-medium hover:text-mk-gold transition duration-200">Reseñas</a> <a href="#servicios" class="text-sm font-medium hover:text-mk-gold transition duration-200">Precios</a>
+                <a href="#social" class="text-sm font-medium hover:text-mk-gold transition duration-200">Proyecto Social</a>
+            </nav>
+
+            <a href="#contacto" class="hidden md:block px-6 py-2 bg-mk-gold text-gray-950 font-bold text-sm rounded-lg shadow-lg btn-gold transition duration-300">
+                RESERVAR CITA
+            </a>
+
+            <button id="mobile-menu-button" class="md:hidden text-white p-2 rounded-lg hover:bg-gray-800 transition duration-200">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+
+        <nav id="mobile-menu" class="hidden md:hidden absolute w-full bg-gray-950/95 shadow-2xl pb-4">
+            <a href="#domicilio" class="block px-4 py-2 text-base hover:bg-gray-800 transition duration-200">Servicio a Domicilio</a>
+            <a href="#catalogo" class="block px-4 py-2 text-base hover:bg-gray-800 transition duration-200">Catálogo</a> <a href="#resenas" class="block px-4 py-2 text-base hover:bg-gray-800 transition duration-200">Reseñas</a> <a href="#servicios" class="block px-4 py-2 text-base hover:bg-gray-800 transition duration-200">Precios</a>
+            <a href="#social" class="block px-4 py-2 text-base hover:bg-gray-800 transition duration-200">Proyecto Social</a>
+            <a href="#contacto" class="block mx-4 mt-2 px-4 py-2 text-center bg-mk-gold text-gray-950 font-bold rounded-lg btn-gold transition duration-300">RESERVAR CITA</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero-bg min-h-screen flex items-center justify-center text-center border-b border-mk-gold/20">
+            <div class="px-4 sm:px-6 lg:px-8 max-w-2xl py-24">
+                <p class="text-sm uppercase tracking-widest text-mk-gold mb-4 font-bold">MONKEY KING BARBER SHOP</p>
+                
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black mb-6 leading-tight text-white">
+                    <span class="text-mk-gold">Cortes Profesionales</span> a Domicilio en el Callao.
+                </h1>
+                <p class="text-xl sm:text-2xl text-gray-300 mb-10 font-light italic">
+                    "Donde te sentirás cómodo y recibirás un trato personalizado y único."
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="#contacto" class="px-8 py-3 bg-mk-gold text-gray-950 font-bold text-lg rounded-xl shadow-2xl shadow-mk-gold/40 btn-gold transition duration-300 transform hover:scale-105 inline-flex items-center justify-center space-x-2">
+                        RESERVAR POR WHATSAPP
+                        <i data-lucide="send" class="w-5 h-5"></i>
+                    </a>
+                    <a href="#servicios" class="px-8 py-3 border-2 border-white text-white font-bold text-lg rounded-xl shadow-lg transition duration-300 transform hover:border-mk-gold hover:text-mk-gold inline-flex items-center justify-center">
+                        VER PRECIOS
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section>
+    <h1>Monkey King Barber Shop</h1>
+    <p style="text-align:center;">Cortes profesionales a domicilio y en local, con atención personalizada.</p>
+</section>
+
+<section>
+    <h2>Catálogo de Servicios</h2>
+
+    <div class="catalogo">
+
+        <div class="item">
+            <img src="logo.png/corteclasico.jpg">
+            <h3>Corte Clásico</h3>
+            <p class="precio">S/ 20</p>
+        </div>
+
+        <div class="item">
+            <img src="logo.png/fademoderno.webp">
+            <h3>Fade Moderno</h3>
+            <p class="precio">S/ 25</p>
+        </div>
+
+        <div class="item">
+            <img src="logo.png/corte+barba.jpeg">
+            <h3>Diseños</h3>
+            <p class="precio">S/ 15 - S/ 25</p>
+        </div>
+
+        <div class="item">
+            <img src="logo.png/cortebarba.jpg">
+            <h3>Barba Afilada</h3>
+            <p class="precio">S/ 15</p>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2>Reseñas</h2>
+
+    <div class="reseña">⭐⭐⭐⭐⭐ — “Servicio profesional, puntual y detallista.”</div>
+    <div class="reseña">⭐⭐⭐⭐⭐ — “El mejor barbero del Callao, recomendado.”</div>
+    <div class="reseña">⭐⭐⭐⭐ — “Buen precio y calidad.”</div>
+</section>
+
+        <section id="domicilio" class="py-20 md:py-32 bg-gray-950 bg-pattern">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-black text-center mb-4 text-white">La Experiencia Monkey King</h2>
+                <p class="text-xl text-gray-400 text-center mb-16 max-w-2xl mx-auto">
+                    Transformamos tu espacio en una barbería privada. Comodidad, puntualidad y precisión, sin que te muevas de casa.
+                </p>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                    <div class="text-center p-6 border border-gray-800 rounded-xl shadow-xl hover:border-mk-gold/50 transition duration-300">
+                        <i data-lucide="clock" class="w-12 h-12 text-mk-gold mx-auto mb-4"></i>
+                        <h3 class="text-2xl font-bold mb-3 text-white">Puntualidad en la Cita</h3>
+                        <p class="text-gray-400">
+                            Gestionamos las citas y zonas de atención para llegar a tiempo, garantizando tu valioso tiempo.
+                        </p>
+                    </div>
+
+                    <div class="text-center p-6 border border-gray-800 rounded-xl shadow-xl hover:border-mk-gold/50 transition duration-300">
+                        <i data-lucide="users" class="w-12 h-12 text-mk-gold mx-auto mb-4"></i>
+                        <h3 class="text-2xl font-bold mb-3 text-white">Atención Confianza</h3>
+                        <p class="text-gray-400">
+                            Relación confiable, cercana y profesional. Promociones exclusivas para clientes frecuentes.
+                        </p>
+                    </div>
+
+                    <div class="text-center p-6 border border-gray-800 rounded-xl shadow-xl hover:border-mk-gold/50 transition duration-300">
+                        <i data-lucide="briefcase" class="w-12 h-12 text-mk-gold mx-auto mb-4"></i>
+                        <h3 class="text-2xl font-bold mb-3 text-white">Calidad Asegurada</h3>
+                        <p class="text-gray-400">
+                            Usamos equipos y herramientas portátiles de barbería de alta gama para resultados profesionales.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="mt-20 p-8 bg-gray-900 rounded-2xl border-l-4 border-mk-gold shadow-2xl max-w-4xl mx-auto">
+                    <h3 class="text-2xl font-black text-white mb-4 flex items-center space-x-2">
+                        <i data-lucide="target" class="w-6 h-6 text-mk-gold"></i>
+                        <span>Ideal para:</span>
+                    </h3>
+                    <ul class="grid grid-cols-1 md:grid-cols-2 text-gray-300 space-y-3">
+                        <li class="flex items-start space-x-2"><span class="text-mk-gold font-bold text-xl">•</span><p>Personas con poco tiempo o que prefieren atención en casa.</p></li>
+                        <li class="flex items-start space-x-2"><span class="text-mk-gold font-bold text-xl">•</span><p>Adultos mayores o personas con movilidad reducida.</p></li>
+                        <li class="flex items-start space-x-2"><span class="text-mk-gold font-bold text-xl">•</span><p>Jóvenes del Callao que buscan estilo moderno sin desplazarse.</p></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="resenas" class="py-20 md:py-32 bg-gray-900 border-t border-mk-gold/20">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-4xl font-black text-center mb-4 text-white">Nuestros Clientes lo Confirman</h2>
+                <p class="text-xl text-gray-400 text-center mb-16 max-w-2xl mx-auto">
+                    "Las reseñas son ficticias, pero deben colocarlas para creerse el proyecto." - Prof.
+                </p>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="p-6 bg-gray-950 rounded-xl shadow-2xl border-t-4 border-mk-gold/50">
+                        <i data-lucide="star" class="w-5 h-5 text-mk-gold fill-mk-gold mb-4 inline-block"></i>
+                        <i data-lucide="star" class="w-5 h-5 text-mk-gold fill-mk-gold inline-block"></i>
+                        <i data-lucide="star" class="w-5 h-5 text-mk-gold fill-mk-gold inline-block"></i>
+                        <i data-lucide="star" class="w-5 h-5 text-mk-gold fill-mk-gold inline-block"></i>
+                        <i data-lucide="star" class="w-5 h-5 text-mk-gold fill-mk-gold inline-block"></i>
+                        <p class="text-lg italic text-gray-300 mt-2 mb-4">
+                            "La puntualidad y el profesionalismo son de primera. Me hicieron sentir como un rey en mi propia casa. ¡El mejor corte del Callao!"
+                        </p>
+                        <div class="text-sm font-bold text-mk-gold">- Marco G., Bellavista</div>
+                    </div>
+
+                    <div class="p-6 bg-gray-950 rounded-xl shadow-2xl border-t-4 border-mk-gold/50">
+                        <i data-lucide="star" class="w-5 h-5 text-mk-gold fill-mk-gold mb-4 inline-block"></i>
+                        <i data-lucide="star" class="w-5 h-5 text-mk-gold fill-mk-gold inline-block"></i>
+                        <i data-lucide="star" class="w-5 h-5 text-mk-gold fill-mk-gold inline-block"></i>
+                        <i data-lucide="star" class="w-5 h-5 text-mk-gold fill-mk-gold inline-block"></i>
+                        <i data-lucide="star" class="w-5 h-5 text-mk-gold fill-mk-gold inline-block"></i>
+                        <p class="text-lg italic text-gray-300 mt-2 mb-4">
+                            "Excelente trato. Necesitaba un perfilado urgente y vinieron con todo el equipo. No vuelvo a la barbería tradicional. Súper recomendado."
+                        </p>
+                        <div class="text-sm font-bold text-mk-gold">- Juan C., La Punta</div>
+                    </div>
+
+                    <div class="p-6 bg-gray-950 rounded-xl shadow-2xl border-t-4 border-mk-gold/50">
+                        <i data-lucide="star" class="w-5 h-5 text-mk-gold fill-mk-gold mb-4 inline-block"></i>
+                        <i data-lucide="star" class="w-5 h-5 text-mk-gold fill-mk-gold inline-block"></i>
+                        <i data-lucide="star" class="w-5 h-5 text-mk-gold fill-mk-gold inline-block"></i>
+                        <i data-lucide="star" class="w-5 h-5 text-mk-gold fill-mk-gold inline-block"></i>
+                        <i data-lucide="star" class="w-5 h-5 text-mk-gold fill-mk-gold inline-block"></i>
+                        <p class="text-lg italic text-gray-300 mt-2 mb-4">
+                            "Mi abuelo no puede moverse y el servicio a domicilio fue perfecto. Paciencia y calidad. Es un servicio que la comunidad necesita."
+                        </p>
+                        <div class="text-sm font-bold text-mk-gold">- Elena F., Carmen de la Legua</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="catalogo" class="py-20 md:py-32 bg-gray-950 bg-pattern border-t border-mk-gold/20">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-black text-center mb-4 text-white">Catálogo de Estilos & Acabados</h2>
+                <p class="text-xl text-gray-400 text-center mb-16 max-w-2xl mx-auto">
+                    Inspírate con nuestra galería. Cada estilo es ejecutado con la máxima precisión y las herramientas de más alta calidad.
+                </p>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="bg-gray-900 rounded-xl shadow-2xl border border-gray-800 overflow-hidden hover:border-mk-gold transition duration-300">
+                        <div class="h-56 bg-gray-800 flex items-center justify-center">
+                             <i data-lucide="scissors" class="w-16 h-16 text-mk-gold"></i>
+                        </div>
+                        <div class="p-6 text-left">
+                            <h3 class="text-2xl font-bold text-white mb-2">High Fade Clásico</h3>
+                            <p class="text-mk-gold font-black text-xl mb-3">S/30</p>
+                            <p class="text-gray-400 text-sm">Desvanecido alto o medio, terminado con navaja para un contorno limpio y definido. Un clásico atemporal.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-gray-900 rounded-xl shadow-2xl border border-gray-800 overflow-hidden hover:border-mk-gold transition duration-300">
+                        <div class="h-56 bg-gray-800 flex items-center justify-center">
+                             <i data-lucide="droplet" class="w-16 h-16 text-mk-gold"></i>
+                        </div>
+                        <div class="p-6 text-left">
+                            <h3 class="text-2xl font-bold text-white mb-2">Perfilado y Tratamiento de Barba</h3>
+                            <p class="text-mk-gold font-black text-xl mb-3">S/25</p>
+                            <p class="text-gray-400 text-sm">Moldeado de barba con trimmer y acabado en caliente. Incluye aceites hidratantes premium.</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-gray-900 rounded-xl shadow-2xl border border-gray-800 overflow-hidden hover:border-mk-gold transition duration-300">
+                        <div class="h-56 bg-gray-800 flex items-center justify-center">
+                            <i data-lucide="bar-chart-3" class="w-16 h-16 text-mk-gold"></i>
+                        </div>
+                        <div class="p-6 text-left">
+                            <h3 class="text-2xl font-bold text-white mb-2">Taper Fade Moderno</h3>
+                            <p class="text-mk-gold font-black text-xl mb-3">S/35</p>
+                            <p class="text-gray-400 text-sm">Desvanecimiento sutil solo en patillas y nuca. Ideal para mantener longitud en los laterales.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-12 text-center">
+                    <a href="#contacto" class="px-8 py-3 border-2 border-mk-gold text-mk-gold font-bold text-lg rounded-xl transition duration-300 hover:bg-mk-gold hover:text-gray-950 inline-flex items-center justify-center">
+                        SOLICITAR MI ESTILO
+                    </a>
+                </div>
+            </div>
+        </section>
+        
+        <section id="servicios" class="py-20 md:py-32 bg-gray-900 border-t border-mk-gold/20">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-4xl font-black mb-12 text-white">Nuestra Lista de Precios</h2>
+                
+                <div class="space-y-6">
+                    <div class="flex justify-between items-center p-4 bg-gray-950 rounded-xl shadow-lg border-b-2 border-mk-gold/50">
+                        <div class="text-left">
+                            <h3 class="text-2xl font-bold text-white">Corte de Cabello Profesional</h3>
+                            <p class="text-gray-400 text-sm">Incluye diseño de estilo, navaja y styling final.</p>
+                        </div>
+                        <span class="text-3xl font-black text-mk-gold">S/30</span>
+                    </div>
+
+                    <div class="flex justify-between items-center p-4 bg-gray-950 rounded-xl shadow-lg border-b-2 border-mk-gold/50">
+                        <div class="text-left">
+                            <h3 class="text-2xl font-bold text-white">Arreglo de Barba y Perfilado</h3>
+                            <p class="text-gray-400 text-sm">Tratamiento con aceites premium, perfilado con navaja.</p>
+                        </div>
+                        <span class="text-3xl font-black text-mk-gold">S/25</span>
+                    </div>
+
+                    <div class="flex justify-between items-center p-6 bg-gray-800 rounded-xl shadow-2xl shadow-mk-gold/30 border-2 border-mk-gold transform scale-[1.02]">
+                        <div class="text-left">
+                            <h3 class="text-2xl font-black text-mk-gold">Paquete "Real" (Corte + Barba)</h3>
+                            <p class="text-gray-300 text-sm">La experiencia completa, tu look transformado. Ahorra S/5.</p>
+                        </div>
+                        <span class="text-4xl font-black text-mk-gold">S/50</span>
+                    </div>
+
+                    <div class="flex justify-between items-center p-4 bg-gray-950 rounded-xl shadow-lg border-b-2 border-mk-gold/50">
+                        <div class="text-left">
+                            <h3 class="text-2xl font-bold text-white">Corte Full Navaja</h3>
+                            <p class="text-gray-400 text-sm">Diseño de corte únicamente con navaja y desvanecido.</p>
+                        </div>
+                        <span class="text-3xl font-black text-mk-gold">S/40</span>
+                    </div>
+                </div>
+
+                <div class="mt-12">
+                    <a href="#contacto" class="px-8 py-3 bg-mk-gold text-gray-950 font-bold text-lg rounded-xl shadow-2xl btn-gold transition duration-300">
+                        ¡QUIERO ESTE SERVICIO!
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="social" class="py-20 md:py-32 bg-gray-950 bg-pattern border-t border-mk-gold/20">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                    <div class="order-2 lg:order-1">
+                        <i data-lucide="gem" class="w-16 h-16 text-mk-gold mb-4"></i>
+                        <p class="text-sm uppercase tracking-widest text-mk-gold mb-2 font-bold">Nuestra Misión</p>
+                        <h2 class="text-4xl font-black mb-6 text-white">"Corte del Futuro"</h2>
+                        
+                        <p class="text-lg text-gray-300 mb-6">
+                            Este proyecto social busca ofrecer una **alternativa real para la inclusión social** en el Callao, promoviendo que cada participante pueda obtener un empleo o iniciar su propio emprendimiento.
+                        </p>
+                        <p class="text-lg text-gray-300 mb-8">
+                            "CORTE DEL FUTURO" une **Creatividad + Capacitación + Emprendimiento** para construir futuros más prósperos y equitativos.
+                        </p>
+                        <a href="#contacto" class="px-6 py-2 border-2 border-mk-gold text-mk-gold font-bold rounded-lg hover:bg-mk-gold hover:text-gray-950 transition duration-300 inline-flex items-center space-x-2">
+                            MÁS INFORMACIÓN
+                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                    
+                    <div class="order-1 lg:order-2">
+                        <div class="w-full h-80 bg-gray-800 rounded-xl flex items-center justify-center border-4 border-mk-gold/50 shadow-2xl">
+                            <p class="text-2xl text-mk-gold font-bold">FOUNDATION SCHOOL</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="py-20 md:py-32 bg-gray-900 border-t border-gray-800">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-black text-center mb-4 text-white">Reserva tu Transformación</h2>
+                <p class="text-xl text-gray-400 text-center mb-12">
+                    Agenda tu cita a domicilio en cualquier zona del Callao.
+                </p>
+                
+                <form id="reservation-form" class="space-y-6 bg-gray-950 p-8 rounded-2xl shadow-2xl border border-gray-800">
+                    <div>
+                        <label for="reserva_nombre" class="block text-sm font-medium text-white mb-2">Nombre Completo</label>
+                        <input type="text" id="reserva_nombre" name="nombre" placeholder="Tu nombre..." class="w-full px-4 py-3 rounded-lg bg-gray-800 border border-gray-700 focus:border-mk-gold focus:ring focus:ring-mk-gold/50 text-white" required>
+                    </div>
+                    <div>
+                        <label for="reserva_telefono" class="block text-sm font-medium text-white mb-2">WhatsApp / Teléfono</label>
+                        <input type="tel" id="reserva_telefono" name="telefono" placeholder="+51 9XX XXX XXX" class="w-full px-4 py-3 rounded-lg bg-gray-800 border border-gray-700 focus:border-mk-gold focus:ring focus:ring-mk-gold/50 text-white" required>
+                    </div>
+                    <div>
+                        <label for="reserva_servicio" class="block text-sm font-medium text-white mb-2">Servicio</label>
+                        <select id="reserva_servicio" name="servicio" class="w-full px-4 py-3 rounded-lg bg-gray-800 border border-gray-700 focus:border-mk-gold focus:ring focus:ring-mk-gold/50 text-white" required>
+                            <option value="" disabled selected>Selecciona un servicio</option>
+                            <option value="Corte_Cabello">Corte de Cabello (S/30)</option>
+                            <option value="Arreglo_Barba">Arreglo de Barba (S/25)</option>
+                            <option value="Paquete_Real">Paquete Real (S/50)</option>
+                            <option value="Consulta_Social">Consulta sobre Proyecto Social</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="reserva_direccion" class="block text-sm font-medium text-white mb-2">Dirección en Callao</label>
+                        <textarea id="reserva_direccion" name="direccion" rows="2" placeholder="Av., Urb., y referencias" class="w-full px-4 py-3 rounded-lg bg-gray-800 border border-gray-700 focus:border-mk-gold focus:ring focus:ring-mk-gold/50 text-white" required></textarea>
+                    </div>
+                    <button type="submit" class="w-full px-6 py-3 bg-mk-gold text-gray-950 font-bold text-lg rounded-xl shadow-lg btn-gold transition duration-300 transform hover:scale-[1.01]">
+                        ENVIAR RESERVA
+                    </button>
+                </form>
+
+                <div id="confirm-message" class="hidden mt-6 bg-green-900/50 p-4 rounded-lg border border-green-700 text-green-300 text-center">
+                    <p class="font-semibold flex items-center justify-center space-x-2">
+                        <i data-lucide="check-circle" class="w-5 h-5"></i>
+                        <span>¡Reserva enviada! Te contactaremos vía WhatsApp para confirmar fecha y hora.</span>
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-950 border-t-4 border-mk-gold/20 py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <a href="#" class="text-xl font-black tracking-widest text-mk-gold mb-4 block">MONKEY KING BARBER SHOP</a>
+            
+            <div class="flex justify-center space-x-6 mb-6">
+                <a href="#" class="text-gray-400 hover:text-mk-gold transition duration-200"><i data-lucide="instagram" class="w-6 h-6"></i></a>
+                <a href="#" class="text-gray-400 hover:text-mk-gold transition duration-200"><i data-lucide="facebook" class="w-6 h-6"></i></a>
+                <a href="#" class="text-gray-400 hover:text-mk-gold transition duration-200"><i data-lucide="tiktok" class="w-6 h-6"></i></a>
+            </div>
+            
+            <nav class="space-x-4 mb-4 text-sm text-gray-500">
+                <a href="#domicilio" class="hover:text-white">Servicio</a>
+                <span class="text-mk-gold">|</span>
+                <a href="#catalogo" class="hover:text-white">Catálogo</a> <span class="text-mk-gold">|</span>
+                <a href="#resenas" class="hover:text-white">Reseñas</a> <span class="text-mk-gold">|</span>
+                <a href="#social" class="hover:text-white">Proyecto</a>
+                <span class="text-mk-gold">|</span>
+                <a href="#contacto" class="hover:text-white">Reserva</a>
+            </nav>
+
+            <p class="text-sm text-gray-600 mt-4">
+                &copy; <span id="current-year"></span> Monkey King Barber Shop. Todos los derechos reservados.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Inicializa los íconos de Lucide
+            lucide.createIcons();
+
+            // Toggle del Menú Móvil
+            const menuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+
+            menuButton.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            // Cierra el menú al hacer clic en un enlace
+            mobileMenu.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                });
+            });
+
+            // Lógica del Formulario de Reserva (Simulación)
+            const form = document.getElementById('reservation-form');
+            const confirmMessage = document.getElementById('confirm-message');
+
+            form.addEventListener('submit', (e) => {
+                e.preventDefault();
+                
+                // Muestra el mensaje de confirmación
+                confirmMessage.classList.remove('hidden');
+                
+                // Opcional: Construir el mensaje de WhatsApp (ejemplo)
+                const nombre = document.getElementById('reserva_nombre').value;
+                const telefono = document.getElementById('reserva_telefono').value;
+                const servicio = document.getElementById('reserva_servicio').options[document.getElementById('reserva_servicio').selectedIndex].text;
+                const direccion = document.getElementById('reserva_direccion').value;
+
+                console.log(`Reserva enviada: ${nombre}, Tel: ${telefono}, Servicio: ${servicio}, Dir: ${direccion}`);
+                
+                // Limpia el formulario
+                form.reset();
+
+                // Oculta el mensaje después de 5 segundos
+                setTimeout(() => {
+                    confirmMessage.classList.add('hidden');
+                }, 5000);
+
+                // SIMULACIÓN DE LINK A WHATSAPP
+                // Para una implementación real, aquí generarías un link de WhatsApp con el mensaje prellenado
+                // const whatsappLink = `https://wa.me/51987654321?text=Hola,%20quisiera%20reservar%20el%20servicio:%20${encodeURIComponent(servicio)}%20para%20la%20dirección:%20${encodeURIComponent(direccion)}`;
+                // window.open(whatsappLink, '_blank');
+            });
+
+            // Año actual para el footer
+            document.getElementById('current-year').textContent = new Date().getFullYear();
+        });
+    </script>
+
+</body>
+</html>
